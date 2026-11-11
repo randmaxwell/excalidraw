@@ -66,6 +66,7 @@
     "stats:compare": "node ./scripts/stats/perf.mjs --compare",
     "build": "yarn --cwd ./excalidraw-app build",
     "build:preview": "yarn --cwd ./excalidraw-app build:preview",
+    "dev": "yarn --cwd ./excalidraw-app vite",
     "start": "yarn --cwd ./excalidraw-app start",
     "start:production": "yarn --cwd ./excalidraw-app start:production",
     "start:example": "yarn build:packages && yarn --cwd ./examples/with-script-in-browser start",
