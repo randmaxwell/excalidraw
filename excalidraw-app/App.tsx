@@ -1306,6 +1306,17 @@ const ExcalidrawWrapper = () => {
           />
         )}
       </Excalidraw>
+      <button
+        className="page-icon-button"
+        type="button"
+        aria-label="Return to the top"
+        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      >
+        <img
+          src="/Screenshot_2026-12-07_at_10.14.23_AM.png"
+          alt=""
+        />
+      </button>
     </div>
   );
 };

@@ -86,6 +86,54 @@
   }
 }
 
+.page-icon-button {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 20;
+  display: grid;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0.75rem;
+  background: transparent;
+  cursor: pointer;
+  box-shadow: 0 0.5rem 1.25rem rgb(0 0 0 / 18%);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 0.75rem 1.5rem rgb(0 0 0 / 24%);
+  }
+
+  &:focus-visible {
+    outline: 0.1875rem solid var(--color-primary);
+    outline-offset: 0.25rem;
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 40rem) {
+  .page-icon-button {
+    right: 1rem;
+    bottom: 1rem;
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
 .plus-banner {
   --plus-banner-bg: #f0efff;
   --plus-banner-bg-hover: var(--color-primary-light);
